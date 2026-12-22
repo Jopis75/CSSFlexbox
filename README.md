@@ -7,4 +7,10 @@ krav:
 4. Det ska vara ett snyggt och jämnt avstånd (mellanrum) mellan varje parkeringsruta.
 5. Inuti varje parkeringsruta ska bilen ( ) vara helt centrerad både vågrätt och lodrätt.
 
-<img width="1367" height="917" alt="image" src="https://github.com/user-attachments/assets/8e1ed0cc-fe45-4ed2-808f-3e073b43799e" />
+
+<img width="1332" height="1016" alt="image" src="https://github.com/user-attachments/assets/8e02c656-2ebf-4fe0-83ea-27b99778d773" />
+
+<img width="676" height="1017" alt="image" src="https://github.com/user-attachments/assets/88e7c4b2-385f-4e75-99a3-6ab33eefd168" />
+
+
+
