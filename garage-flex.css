@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.garage-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.garage-floor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.parking-spot {
+    width: 150px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #555;
+}
